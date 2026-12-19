@@ -59,6 +59,16 @@ wrong, and Clive, a garden gnome from the junkyard next door, starts selling lov
 episodes stand alone, and some carry on into the next. Between episodes, Clive introduces
 the cast in full-page character guides.
 
+### Kentucky Bill and the Pirates of Cornfield County
+**No. 1** · In progress · [Start reading](https://arnegleason.github.io/keith-psychic-detective/#kentucky-bill)
+
+The bank wants the Crumpler farm by Friday. A thirsty scarecrow offers Bill the
+treasure of the Mexican goat pirates in exchange for one swig of moonshine.
+Pedro the crow has reservations.
+
+Hold your phone upright for whole pages or turn it sideways for the wide panels.
+The Page and Frame buttons let you choose manually.
+
 ## Reading on any screen
 
 <img src="screenshots/slide.gif" align="right" width="280" alt="Frame mode on a phone, sliding from frame to frame along a Captain Beefheart strip with motion blur">
@@ -183,6 +193,21 @@ a comic or episodes, `phones` refreshes the shelf image, which shows each comic'
 ```bash
 python3 tools/readme_screenshots.py phones
 ```
+
+### Continuing Kentucky Bill from chat
+
+Ask the connected GitHub assistant to publish the final page or replace a named page.
+Use the finished comic PNG only. Keep drafts and private reference photos out of the repo.
+Append the next two-digit number in `source-images-kentucky-bill/` (00 is the cover),
+then add the scene and frame titles to `tools/stories/kentucky-bill.json`.
+For revisions, keep the original number so links stay valid.
+
+Run `python3 tools/build.py kentucky-bill` and check the detected frames.
+The `widePanels` setting uses one full-width panel per row, without the repeated
+page overview in Frame mode. Check the title banner and use a rows override if needed.
+Test portrait and landscape, then commit the source, story, changed files in
+`comics/kentucky-bill/`, `comics/index.json` and any changed `social.jpg` together.
+Verify the Pages deployment. This uses the existing static site and needs no phone checkout.
 
 ### Adding strips to a comic
 

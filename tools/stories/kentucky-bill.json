@@ -1,0 +1,271 @@
+{
+  "title": "Kentucky Bill and the Pirates of Cornfield County",
+  "subtitle": "The bank wants the farm by Friday. A scarecrow wants a drink.",
+  "issue": "No. 1",
+  "status": "in-progress",
+  "format": "pages",
+  "widePanels": true,
+  "source": "source-images-kentucky-bill",
+  "scenes": [
+    {
+      "id": "cover",
+      "title": "Cover"
+    },
+    {
+      "id": "p1",
+      "num": 1,
+      "title": "A Swig for a Scarecrow"
+    },
+    {
+      "id": "p2",
+      "num": 2,
+      "title": "Six Hundred Miles Inland"
+    },
+    {
+      "id": "p3",
+      "num": 3,
+      "title": "The Great Goat Ransom"
+    },
+    {
+      "id": "p4",
+      "num": 4,
+      "title": "Three Angry Letters"
+    },
+    {
+      "id": "p5",
+      "num": 5,
+      "title": "Cut Loose"
+    },
+    {
+      "id": "p6",
+      "num": 6,
+      "title": "A Private Negotiation"
+    },
+    {
+      "id": "p7",
+      "num": 7,
+      "title": "Over the Hill"
+    },
+    {
+      "id": "p8",
+      "num": 8,
+      "title": "The Summer Uniform"
+    },
+    {
+      "id": "p9",
+      "num": 9,
+      "title": "One More Lap"
+    },
+    {
+      "id": "p10",
+      "num": 10,
+      "title": "A Deal with Mr. Butts"
+    },
+    {
+      "id": "p11",
+      "num": 11,
+      "title": "Full Court Dress"
+    }
+  ],
+  "pages": [
+    {
+      "file": "00.png",
+      "kind": "cover",
+      "scene": "cover",
+      "frames": [
+        "Cover"
+      ]
+    },
+    {
+      "file": "01.png",
+      "kind": "page",
+      "scene": "p1",
+      "frames": [
+        "Friday Deadline",
+        "The Offer",
+        "Wrong End"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ],
+      "rows": [
+        [
+          121,
+          123
+        ],
+        [
+          624,
+          629
+        ],
+        [
+          1080,
+          1086
+        ]
+      ]
+    },
+    {
+      "file": "02.png",
+      "kind": "page",
+      "scene": "p2",
+      "frames": [
+        "Who Do You Trust?",
+        "Landlocked",
+        "Mexican Goat Pirates"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ],
+      "rows": [
+        [
+          122,
+          125
+        ],
+        [
+          602,
+          608
+        ],
+        [
+          1064,
+          1070
+        ]
+      ]
+    },
+    {
+      "file": "03.png",
+      "kind": "page",
+      "scene": "p3",
+      "frames": [
+        "Summer of 1887",
+        "Stablemates",
+        "Worth Their Weight"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "04.png",
+      "kind": "page",
+      "scene": "p4",
+      "frames": [
+        "William Earl Crumpler",
+        "A Parched Scarecrow",
+        "The Knot"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "05.png",
+      "kind": "page",
+      "scene": "p5",
+      "frames": [
+        "Miracle Moonshine",
+        "Sleight of Hand",
+        "Catch Me"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "06.png",
+      "kind": "page",
+      "scene": "p6",
+      "frames": [
+        "Leaking Straw",
+        "The Goat Costs Extra"
+      ],
+      "gutters": [
+        [],
+        []
+      ]
+    },
+    {
+      "file": "07.png",
+      "kind": "page",
+      "scene": "p7",
+      "frames": [
+        "The Intruder",
+        "Familiar Face",
+        "A Tip for the King"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "08.png",
+      "kind": "page",
+      "scene": "p8",
+      "frames": [
+        "Incognito",
+        "Master of Goats",
+        "Behind the Gate"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "09.png",
+      "kind": "page",
+      "scene": "p9",
+      "frames": [
+        "Consuela",
+        "Expecting Company",
+        "The Bell"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "10.png",
+      "kind": "page",
+      "scene": "p10",
+      "frames": [
+        "Three Generations",
+        "Hush Money",
+        "Cut Him In"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "11.png",
+      "kind": "page",
+      "scene": "p11",
+      "frames": [
+        "The Royal Interruption",
+        "Mistaken Identity",
+        "Up a Fence"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    }
+  ]
+}

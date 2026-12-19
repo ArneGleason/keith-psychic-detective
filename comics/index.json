@@ -57,6 +57,20 @@
    "units": 50,
    "strips": 50,
    "frames": 281
+  },
+  {
+   "id": "kentucky-bill",
+   "title": "Kentucky Bill and the Pirates of Cornfield County",
+   "subtitle": "The bank wants the farm by Friday. A scarecrow wants a drink.",
+   "issue": "No. 1",
+   "status": "in-progress",
+   "cover": "comics/kentucky-bill/cover.jpg?v=cb7dfd791f",
+   "coverW": 720,
+   "coverH": 1080,
+   "unit": "page",
+   "units": 11,
+   "strips": 11,
+   "frames": 32
   }
  ]
 }

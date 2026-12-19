@@ -162,7 +162,8 @@
     $('t-main').textContent = main;
     $('t-rest').textContent = rest ? `: ${rest}` : '';
     $('index-title').textContent = data.title;
-    const whole = data.unit === 'episode' ? 'page' : 'strip';
+    pref = data.widePanels ? 'auto' : store.get('mve-mode') || store.get('krpd-mode') || 'auto';
+    const whole = data.unit === 'episode' || data.unit === 'page' ? 'page' : 'strip';
     $('mode-strip').textContent = whole[0].toUpperCase() + whole.slice(1);
     $('mode-strip').title = `One ${whole} at a time (S)`;
   }
@@ -331,7 +332,7 @@
   }
 
   function setMode(m, explicit) {
-    if (explicit) { pref = m; store.set('mve-mode', m); }
+    if (explicit) { pref = m; if (!comic?.widePanels) store.set('mve-mode', m); }
     if (m !== mode && comic) {
       const cur = list()[idx];
       mode = m;
@@ -359,6 +360,10 @@
 
   // Whole strips or pages when they would show big enough to read, otherwise frame by frame.
   function autoMode() {
+    // Wide panels gain no width when zoomed on an upright phone.
+    if (comic?.widePanels) {
+      return stage.clientWidth > stage.clientHeight && stage.clientHeight < 600 ? 'frame' : 'strip';
+    }
     const t = typicalPage();
     const s = Math.min(stage.clientWidth / t.w, stage.clientHeight / t.h);
     return t.w * s < (t.w > t.h ? AUTO_FRAME_BELOW : AUTO_FRAME_BELOW_TALL) ? 'frame' : 'strip';
@@ -471,6 +476,10 @@
     syncModeButtons();
     const p = Math.min(Math.max(page || 1, 1), pages.length) - 1;
     const f = Math.min(Math.max(frame || 1, 1), pages[p].frames.length) - 1;
+    if (comic.widePanels && frame && pref === 'auto') {
+      mode = 'frame';
+      syncModeButtons();
+    }
     const target = indexFor(p, f);
     closeOverlays();
     if (wasReading && !fresh) {

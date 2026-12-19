@@ -1,0 +1,527 @@
+{
+ "id": "kentucky-bill",
+ "title": "Kentucky Bill and the Pirates of Cornfield County",
+ "subtitle": "The bank wants the farm by Friday. A scarecrow wants a drink.",
+ "issue": "No. 1",
+ "status": "in-progress",
+ "unit": "page",
+ "sceneLabel": "Page",
+ "cover": "comics/kentucky-bill/cover.jpg?v=cb7dfd791f",
+ "coverW": 720,
+ "coverH": 1080,
+ "scenes": [
+  {
+   "num": null,
+   "title": "Cover"
+  },
+  {
+   "num": 1,
+   "title": "A Swig for a Scarecrow"
+  },
+  {
+   "num": 2,
+   "title": "Six Hundred Miles Inland"
+  },
+  {
+   "num": 3,
+   "title": "The Great Goat Ransom"
+  },
+  {
+   "num": 4,
+   "title": "Three Angry Letters"
+  },
+  {
+   "num": 5,
+   "title": "Cut Loose"
+  },
+  {
+   "num": 6,
+   "title": "A Private Negotiation"
+  },
+  {
+   "num": 7,
+   "title": "Over the Hill"
+  },
+  {
+   "num": 8,
+   "title": "The Summer Uniform"
+  },
+  {
+   "num": 9,
+   "title": "One More Lap"
+  },
+  {
+   "num": 10,
+   "title": "A Deal with Mr. Butts"
+  },
+  {
+   "num": 11,
+   "title": "Full Court Dress"
+  }
+ ],
+ "pages": [
+  {
+   "id": "01",
+   "src": "comics/kentucky-bill/pages/01.jpg?v=ff389c05bc",
+   "thumb": "comics/kentucky-bill/thumbs/01.jpg?v=e3295ed835",
+   "w": 1024,
+   "h": 1536,
+   "kind": "cover",
+   "scene": 0,
+   "frames": [
+    {
+     "rect": [
+      0,
+      0,
+      1024,
+      1536
+     ],
+     "title": "Cover",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "src": "comics/kentucky-bill/pages/02.jpg?v=5ecf8788e0",
+   "thumb": "comics/kentucky-bill/thumbs/02.jpg?v=39962d77c9",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 1,
+   "frames": [
+    {
+     "rect": [
+      0,
+      119,
+      1024,
+      510
+     ],
+     "title": "Friday Deadline",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      625,
+      1024,
+      460
+     ],
+     "title": "The Offer",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1082,
+      1024,
+      454
+     ],
+     "title": "Wrong End",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "src": "comics/kentucky-bill/pages/03.jpg?v=87734bba6b",
+   "thumb": "comics/kentucky-bill/thumbs/03.jpg?v=c5963290c7",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 2,
+   "frames": [
+    {
+     "rect": [
+      0,
+      121,
+      1024,
+      486
+     ],
+     "title": "Who Do You Trust?",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      604,
+      1024,
+      465
+     ],
+     "title": "Landlocked",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1066,
+      1024,
+      470
+     ],
+     "title": "Mexican Goat Pirates",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "src": "comics/kentucky-bill/pages/04.jpg?v=69f13c3325",
+   "thumb": "comics/kentucky-bill/thumbs/04.jpg?v=eb1b603a46",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 3,
+   "frames": [
+    {
+     "rect": [
+      0,
+      123,
+      1024,
+      475
+     ],
+     "title": "Summer of 1887",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      593,
+      1024,
+      450
+     ],
+     "title": "Stablemates",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1039,
+      1024,
+      497
+     ],
+     "title": "Worth Their Weight",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "src": "comics/kentucky-bill/pages/05.jpg?v=a95a5ac6e7",
+   "thumb": "comics/kentucky-bill/thumbs/05.jpg?v=23ebf1d939",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 4,
+   "frames": [
+    {
+     "rect": [
+      0,
+      123,
+      1024,
+      577
+     ],
+     "title": "William Earl Crumpler",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      695,
+      1024,
+      435
+     ],
+     "title": "A Parched Scarecrow",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1126,
+      1024,
+      410
+     ],
+     "title": "The Knot",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "src": "comics/kentucky-bill/pages/06.jpg?v=6cde056d69",
+   "thumb": "comics/kentucky-bill/thumbs/06.jpg?v=65a69bd424",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 5,
+   "frames": [
+    {
+     "rect": [
+      0,
+      122,
+      1024,
+      526
+     ],
+     "title": "Miracle Moonshine",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      642,
+      1024,
+      407
+     ],
+     "title": "Sleight of Hand",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1044,
+      1024,
+      492
+     ],
+     "title": "Catch Me",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "src": "comics/kentucky-bill/pages/07.jpg?v=84b4126a3d",
+   "thumb": "comics/kentucky-bill/thumbs/07.jpg?v=aa14985ce1",
+   "w": 1122,
+   "h": 1402,
+   "kind": "page",
+   "scene": 6,
+   "frames": [
+    {
+     "rect": [
+      0,
+      109,
+      1122,
+      537
+     ],
+     "title": "Leaking Straw",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      643,
+      1122,
+      759
+     ],
+     "title": "The Goat Costs Extra",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "src": "comics/kentucky-bill/pages/08.jpg?v=1790f710b6",
+   "thumb": "comics/kentucky-bill/thumbs/08.jpg?v=e2cd494c96",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 7,
+   "frames": [
+    {
+     "rect": [
+      0,
+      92,
+      1024,
+      433
+     ],
+     "title": "The Intruder",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      521,
+      1024,
+      333
+     ],
+     "title": "Familiar Face",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      850,
+      1024,
+      686
+     ],
+     "title": "A Tip for the King",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "src": "comics/kentucky-bill/pages/09.jpg?v=5080d2f38c",
+   "thumb": "comics/kentucky-bill/thumbs/09.jpg?v=2c28cb4333",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 8,
+   "frames": [
+    {
+     "rect": [
+      0,
+      92,
+      1024,
+      504
+     ],
+     "title": "Incognito",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      591,
+      1024,
+      438
+     ],
+     "title": "Master of Goats",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1024,
+      1024,
+      512
+     ],
+     "title": "Behind the Gate",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "src": "comics/kentucky-bill/pages/10.jpg?v=4b594cc67f",
+   "thumb": "comics/kentucky-bill/thumbs/10.jpg?v=bb1b117cbe",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 9,
+   "frames": [
+    {
+     "rect": [
+      0,
+      92,
+      1024,
+      572
+     ],
+     "title": "Consuela",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      660,
+      1024,
+      438
+     ],
+     "title": "Expecting Company",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1094,
+      1024,
+      442
+     ],
+     "title": "The Bell",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "src": "comics/kentucky-bill/pages/11.jpg?v=019d839fbf",
+   "thumb": "comics/kentucky-bill/thumbs/11.jpg?v=3a3e6e0d3e",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 10,
+   "frames": [
+    {
+     "rect": [
+      0,
+      91,
+      1024,
+      464
+     ],
+     "title": "Three Generations",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      550,
+      1024,
+      563
+     ],
+     "title": "Hush Money",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1108,
+      1024,
+      428
+     ],
+     "title": "Cut Him In",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "src": "comics/kentucky-bill/pages/12.jpg?v=2a64d7ba22",
+   "thumb": "comics/kentucky-bill/thumbs/12.jpg?v=6a0ef2165a",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 11,
+   "frames": [
+    {
+     "rect": [
+      0,
+      90,
+      1024,
+      391
+     ],
+     "title": "The Royal Interruption",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      475,
+      1024,
+      402
+     ],
+     "title": "Mistaken Identity",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      871,
+      1024,
+      665
+     ],
+     "title": "Up a Fence",
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "widePanels": true
+}

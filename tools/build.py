@@ -108,7 +108,7 @@ def panel_rects(rgb, override=None):
     return rects
 
 
-def page_rects(rgb, overrides=None, row_gutters=None):
+def page_rects(rgb, overrides=None, row_gutters=None, wide=False):
     """Panels on a full page laid out in rows.
 
     Returns (banner, panels): the title banner's rect or None, and the panel
@@ -154,6 +154,9 @@ def page_rects(rgb, overrides=None, row_gutters=None):
         inner = [c for c in cols if c[0] > 2 and c[1] < w - 3]
         if i < len(overrides) and overrides[i] is not None:
             inner = [tuple(g) for g in overrides[i]]
+        if wide:
+            panels.append([0, max(0, y0 - PAD), w, min(h, y1 + PAD) - max(0, y0 - PAD)])
+            continue
         gut = [left, *inner, right]
         ry0, ry1 = max(0, y0 - PAD), min(h, y1 + PAD)
         for a, b in zip(gut, gut[1:]):
@@ -207,6 +210,7 @@ def build_comic(cid):
     scenes = list(story["scenes"])
     page_cfgs = list(story["pages"])
     episodic = story.get("format") == "pages"
+    wide = story.get("widePanels", False)
     skip = set(story.get("skip", []))
     extra = sorted((f.name for f in src.iterdir()
                     if f.is_file() and f.suffix.lower() in IMAGE_TYPES
@@ -238,7 +242,8 @@ def build_comic(cid):
         if kind == "auto" and episodic and h > w:
             kind, names = "page", None
         if kind == "page":
-            _, found = page_rects(np.asarray(im), p.get("gutters"), p.get("rows"))
+            rgb = np.asarray(im)
+            _, found = page_rects(rgb, p.get("gutters"), p.get("rows"), wide=wide)
             if names is None:
                 names = [None] * len(found)
             elif len(found) != len(names):
@@ -246,7 +251,10 @@ def build_comic(cid):
                          f"{len(names)}. Fix the names, or add a \"gutters\" override for the row whose "
                          f"gutter is hidden by artwork, or a \"rows\" override if rows were missed.")
             # In frame mode a page opens on the whole page, titled with its episode, before its panels.
-            rects, names, intro = [[0, 0, w, h], *found], [None, *names], True
+            if wide:
+                rects = found
+            else:
+                rects, names, intro = [[0, 0, w, h], *found], [None, *names], True
         elif kind in ("strip", "auto"):
             found = panel_rects(np.asarray(im), p.get("gutters"))
             if kind == "auto":
@@ -295,6 +303,8 @@ def build_comic(cid):
         "scenes": [{"num": s.get("num"), "title": s["title"]} for s in scenes],
         "pages": pages,
     }
+    if wide:
+        comic.update(unit="page", sceneLabel="Page", widePanels=True)
     (out / "comic.json").write_text(json.dumps(comic, indent=1, ensure_ascii=False) + "\n")
     panels = sum(1 for p in pages for f in p["frames"] if not f.get("intro"))
     print(f"  {len(pages)} pages, {panels} frames, {total / 1e6:.1f} MB")
