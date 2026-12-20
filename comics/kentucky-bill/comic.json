@@ -57,6 +57,10 @@
   {
    "num": 11,
    "title": "Full Court Dress"
+  },
+  {
+   "num": 12,
+   "title": "Elephants and Mice"
   }
  ],
  "pages": [
@@ -518,6 +522,47 @@
       665
      ],
      "title": "Up a Fence",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "src": "comics/kentucky-bill/pages/13.jpg?v=888c3e8e46",
+   "thumb": "comics/kentucky-bill/thumbs/13.jpg?v=3ff75c9ed2",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 12,
+   "frames": [
+    {
+     "rect": [
+      0,
+      90,
+      1024,
+      478
+     ],
+     "title": "A Goat You Gotta See",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      562,
+      1024,
+      436
+     ],
+     "title": "Elephants and Mice",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      991,
+      1024,
+      545
+     ],
+     "title": "Little Dickey",
      "n": 3
     }
    ]

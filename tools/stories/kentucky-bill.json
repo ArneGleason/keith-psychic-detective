@@ -65,6 +65,11 @@
       "id": "p11",
       "num": 11,
       "title": "Full Court Dress"
+    },
+    {
+      "id": "p12",
+      "num": 12,
+      "title": "Elephants and Mice"
     }
   ],
   "pages": [
@@ -260,6 +265,21 @@
         "The Royal Interruption",
         "Mistaken Identity",
         "Up a Fence"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "12.png",
+      "kind": "page",
+      "scene": "p12",
+      "frames": [
+        "A Goat You Gotta See",
+        "Elephants and Mice",
+        "Little Dickey"
       ],
       "gutters": [
         [],
