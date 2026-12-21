@@ -68,9 +68,9 @@
    "coverW": 720,
    "coverH": 1080,
    "unit": "page",
-   "units": 12,
-   "strips": 12,
-   "frames": 35
+   "units": 15,
+   "strips": 15,
+   "frames": 44
   }
  ]
 }

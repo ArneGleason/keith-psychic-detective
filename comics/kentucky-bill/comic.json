@@ -61,6 +61,18 @@
   {
    "num": 12,
    "title": "Elephants and Mice"
+  },
+  {
+   "num": 13,
+   "title": "Taking Consuela Home"
+  },
+  {
+   "num": 14,
+   "title": "Called ’Em All Juan"
+  },
+  {
+   "num": 15,
+   "title": "The Lost Treasure"
   }
  ],
  "pages": [
@@ -563,6 +575,129 @@
       545
      ],
      "title": "Little Dickey",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "src": "comics/kentucky-bill/pages/14.jpg?v=7909f9011f",
+   "thumb": "comics/kentucky-bill/thumbs/14.jpg?v=3e57a876d2",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 13,
+   "frames": [
+    {
+     "rect": [
+      0,
+      88,
+      1024,
+      528
+     ],
+     "title": "You Asked the Lady?",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      608,
+      1024,
+      456
+     ],
+     "title": "Cash in the Bell",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1057,
+      1024,
+      479
+     ],
+     "title": "Gold Plate",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "src": "comics/kentucky-bill/pages/15.jpg?v=7b4524f887",
+   "thumb": "comics/kentucky-bill/thumbs/15.jpg?v=51608b7f08",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 14,
+   "frames": [
+    {
+     "rect": [
+      0,
+      104,
+      1024,
+      478
+     ],
+     "title": "Captain de la Cabra",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      574,
+      1024,
+      457
+     ],
+     "title": "Twenty-Seven Beauties",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1023,
+      1024,
+      513
+     ],
+     "title": "Juan!",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "src": "comics/kentucky-bill/pages/16.jpg?v=b52a19e5ee",
+   "thumb": "comics/kentucky-bill/thumbs/16.jpg?v=f90e81f0fc",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 15,
+   "frames": [
+    {
+     "rect": [
+      0,
+      123,
+      1024,
+      481
+     ],
+     "title": "Talk of Mutiny",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      599,
+      1024,
+      460
+     ],
+     "title": "Three Trusted Men",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1054,
+      1024,
+      482
+     ],
+     "title": "Wearin’ the Map",
      "n": 3
     }
    ]

@@ -70,6 +70,21 @@
       "id": "p12",
       "num": 12,
       "title": "Elephants and Mice"
+    },
+    {
+      "id": "p13",
+      "num": 13,
+      "title": "Taking Consuela Home"
+    },
+    {
+      "id": "p14",
+      "num": 14,
+      "title": "Called ’Em All Juan"
+    },
+    {
+      "id": "p15",
+      "num": 15,
+      "title": "The Lost Treasure"
     }
   ],
   "pages": [
@@ -280,6 +295,79 @@
         "A Goat You Gotta See",
         "Elephants and Mice",
         "Little Dickey"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "13.png",
+      "kind": "page",
+      "scene": "p13",
+      "frames": [
+        "You Asked the Lady?",
+        "Cash in the Bell",
+        "Gold Plate"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ],
+      "rows": [
+        [
+          91,
+          92
+        ],
+        [
+          611,
+          612
+        ],
+        [
+          1059,
+          1061
+        ]
+      ]
+    },
+    {
+      "file": "14.png",
+      "kind": "page",
+      "scene": "p14",
+      "frames": [
+        "Captain de la Cabra",
+        "Twenty-Seven Beauties",
+        "Juan!"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ],
+      "rows": [
+        [
+          106,
+          108
+        ],
+        [
+          577,
+          578
+        ],
+        [
+          1026,
+          1027
+        ]
+      ]
+    },
+    {
+      "file": "15.png",
+      "kind": "page",
+      "scene": "p15",
+      "frames": [
+        "Talk of Mutiny",
+        "Three Trusted Men",
+        "Wearin’ the Map"
       ],
       "gutters": [
         [],
