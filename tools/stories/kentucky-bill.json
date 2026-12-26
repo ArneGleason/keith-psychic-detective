@@ -85,6 +85,16 @@
       "id": "p15",
       "num": 15,
       "title": "The Lost Treasure"
+    },
+    {
+      "id": "p16",
+      "num": 16,
+      "title": "He’s Got a Hobby"
+    },
+    {
+      "id": "p17",
+      "num": 17,
+      "title": "By Thursday"
     }
   ],
   "pages": [
@@ -368,6 +378,36 @@
         "Talk of Mutiny",
         "Three Trusted Men",
         "Wearin’ the Map"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "16.png",
+      "kind": "page",
+      "scene": "p16",
+      "frames": [
+        "Bells and Riddles",
+        "Eleven Years",
+        "He’s Got a Hobby"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "17.png",
+      "kind": "page",
+      "scene": "p17",
+      "frames": [
+        "Professor Wolfgang von Himmelfahrt",
+        "How Close Are Ya?",
+        "The Moon"
       ],
       "gutters": [
         [],

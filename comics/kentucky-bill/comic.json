@@ -73,6 +73,14 @@
   {
    "num": 15,
    "title": "The Lost Treasure"
+  },
+  {
+   "num": 16,
+   "title": "He’s Got a Hobby"
+  },
+  {
+   "num": 17,
+   "title": "By Thursday"
   }
  ],
  "pages": [
@@ -698,6 +706,88 @@
       482
      ],
      "title": "Wearin’ the Map",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "src": "comics/kentucky-bill/pages/17.jpg?v=dfaa3d7c55",
+   "thumb": "comics/kentucky-bill/thumbs/17.jpg?v=033b7100a7",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 16,
+   "frames": [
+    {
+     "rect": [
+      0,
+      121,
+      1024,
+      442
+     ],
+     "title": "Bells and Riddles",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      557,
+      1024,
+      448
+     ],
+     "title": "Eleven Years",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      999,
+      1024,
+      537
+     ],
+     "title": "He’s Got a Hobby",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "src": "comics/kentucky-bill/pages/18.jpg?v=3d26a232fd",
+   "thumb": "comics/kentucky-bill/thumbs/18.jpg?v=92778adbe2",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 17,
+   "frames": [
+    {
+     "rect": [
+      0,
+      122,
+      1024,
+      521
+     ],
+     "title": "Professor Wolfgang von Himmelfahrt",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      637,
+      1024,
+      463
+     ],
+     "title": "How Close Are Ya?",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1094,
+      1024,
+      442
+     ],
+     "title": "The Moon",
      "n": 3
     }
    ]
