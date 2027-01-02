@@ -81,6 +81,18 @@
   {
    "num": 17,
    "title": "By Thursday"
+  },
+  {
+   "num": 18,
+   "title": "Acoustics, Mr. Butts"
+  },
+  {
+   "num": 19,
+   "title": "The Buried Bell"
+  },
+  {
+   "num": 20,
+   "title": "An Old Family Friend"
   }
  ],
  "pages": [
@@ -788,6 +800,129 @@
       442
      ],
      "title": "The Moon",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "src": "comics/kentucky-bill/pages/19.jpg?v=4c432d5e27",
+   "thumb": "comics/kentucky-bill/thumbs/19.jpg?v=0867532929",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 18,
+   "frames": [
+    {
+     "rect": [
+      0,
+      121,
+      1024,
+      558
+     ],
+     "title": "The Invoice",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      673,
+      1024,
+      514
+     ],
+     "title": "Eleven Years of Research",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1180,
+      1024,
+      356
+     ],
+     "title": "The Other One",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "src": "comics/kentucky-bill/pages/20.jpg?v=4bd45d5ceb",
+   "thumb": "comics/kentucky-bill/thumbs/20.jpg?v=f8f268b847",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 19,
+   "frames": [
+    {
+     "rect": [
+      0,
+      121,
+      1024,
+      558
+     ],
+     "title": "Sympathetic Resonance",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      672,
+      1024,
+      364
+     ],
+     "title": "And the Kerosene?",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1030,
+      1024,
+      506
+     ],
+     "title": "Ernest, Hold My Bells",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "src": "comics/kentucky-bill/pages/21.jpg?v=8fe01282b1",
+   "thumb": "comics/kentucky-bill/thumbs/21.jpg?v=7f32112139",
+   "w": 1024,
+   "h": 1536,
+   "kind": "page",
+   "scene": 20,
+   "frames": [
+    {
+     "rect": [
+      0,
+      122,
+      1024,
+      564
+     ],
+     "title": "Mama’s Dinner Bell",
+     "n": 1
+    },
+    {
+     "rect": [
+      0,
+      680,
+      1024,
+      447
+     ],
+     "title": "Sunday Supper",
+     "n": 2
+    },
+    {
+     "rect": [
+      0,
+      1120,
+      1024,
+      416
+     ],
+     "title": "That Was His Theory",
      "n": 3
     }
    ]

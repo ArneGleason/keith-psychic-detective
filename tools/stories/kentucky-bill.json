@@ -95,6 +95,21 @@
       "id": "p17",
       "num": 17,
       "title": "By Thursday"
+    },
+    {
+      "id": "p18",
+      "num": 18,
+      "title": "Acoustics, Mr. Butts"
+    },
+    {
+      "id": "p19",
+      "num": 19,
+      "title": "The Buried Bell"
+    },
+    {
+      "id": "p20",
+      "num": 20,
+      "title": "An Old Family Friend"
     }
   ],
   "pages": [
@@ -408,6 +423,51 @@
         "Professor Wolfgang von Himmelfahrt",
         "How Close Are Ya?",
         "The Moon"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "18.png",
+      "kind": "page",
+      "scene": "p18",
+      "frames": [
+        "The Invoice",
+        "Eleven Years of Research",
+        "The Other One"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "19.png",
+      "kind": "page",
+      "scene": "p19",
+      "frames": [
+        "Sympathetic Resonance",
+        "And the Kerosene?",
+        "Ernest, Hold My Bells"
+      ],
+      "gutters": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "file": "20.png",
+      "kind": "page",
+      "scene": "p20",
+      "frames": [
+        "Mama’s Dinner Bell",
+        "Sunday Supper",
+        "That Was His Theory"
       ],
       "gutters": [
         [],
